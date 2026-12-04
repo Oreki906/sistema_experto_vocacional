@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Interfaz gráfica",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/interfaz_vocacional.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Pruebas completas",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/experto_vocacional.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Cuestionario por consola",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/experto_vocacional.py",
+      "args": ["aplicar"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Ver reglas",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/experto_vocacional.py",
+      "args": ["reglas"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
